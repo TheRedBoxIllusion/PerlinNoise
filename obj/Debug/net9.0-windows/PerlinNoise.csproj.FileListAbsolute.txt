@@ -1,0 +1,15 @@
+C:\Users\user1\Documents\C#TestingGrounds\PerlinNoise\bin\Debug\net9.0-windows\PerlinNoise.exe
+C:\Users\user1\Documents\C#TestingGrounds\PerlinNoise\bin\Debug\net9.0-windows\PerlinNoise.deps.json
+C:\Users\user1\Documents\C#TestingGrounds\PerlinNoise\bin\Debug\net9.0-windows\PerlinNoise.runtimeconfig.json
+C:\Users\user1\Documents\C#TestingGrounds\PerlinNoise\bin\Debug\net9.0-windows\PerlinNoise.dll
+C:\Users\user1\Documents\C#TestingGrounds\PerlinNoise\bin\Debug\net9.0-windows\PerlinNoise.pdb
+C:\Users\user1\Documents\C#TestingGrounds\PerlinNoise\obj\Debug\net9.0-windows\PerlinNoise.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Documents\C#TestingGrounds\PerlinNoise\obj\Debug\net9.0-windows\PerlinNoise.AssemblyInfoInputs.cache
+C:\Users\user1\Documents\C#TestingGrounds\PerlinNoise\obj\Debug\net9.0-windows\PerlinNoise.AssemblyInfo.cs
+C:\Users\user1\Documents\C#TestingGrounds\PerlinNoise\obj\Debug\net9.0-windows\PerlinNoise.csproj.CoreCompileInputs.cache
+C:\Users\user1\Documents\C#TestingGrounds\PerlinNoise\obj\Debug\net9.0-windows\PerlinNoise.sourcelink.json
+C:\Users\user1\Documents\C#TestingGrounds\PerlinNoise\obj\Debug\net9.0-windows\PerlinNoise.dll
+C:\Users\user1\Documents\C#TestingGrounds\PerlinNoise\obj\Debug\net9.0-windows\refint\PerlinNoise.dll
+C:\Users\user1\Documents\C#TestingGrounds\PerlinNoise\obj\Debug\net9.0-windows\PerlinNoise.pdb
+C:\Users\user1\Documents\C#TestingGrounds\PerlinNoise\obj\Debug\net9.0-windows\PerlinNoise.genruntimeconfig.cache
+C:\Users\user1\Documents\C#TestingGrounds\PerlinNoise\obj\Debug\net9.0-windows\ref\PerlinNoise.dll
